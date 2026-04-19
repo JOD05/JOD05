@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm James Demoya
 
-<!--
-**JOD05/JOD05** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Based in San Francisco. Senior Account Executive at GitLab 
+with a growing interest in software development and AI.
 
-Here are some ideas to get you started:
+**What I'm interested in**
+- Machine Learning
+- Software Development
+- Ethics of Artificial Intelligence
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Currently building with**
+- Claude API
+- Python
+
+---
+
+📍 San Francisco, CA
+💼 linkedin.com/in/jamesdemoya
