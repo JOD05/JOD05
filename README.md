@@ -11,6 +11,7 @@ with a growing interest in software development and AI.
 **Currently building with**
 - Claude API
 - Python
+- DGX Spark
 
 ---
 
